@@ -35,7 +35,7 @@ Open `index.html` locally in a modern browser. The first version is a lightweigh
 
 This is an early-stage open-source project. The initial release focuses on the learning experience and curriculum foundations. We welcome thoughtful feedback, lesson improvements, accessibility suggestions, translations, and code contributions.
 
-Explore the [six-lesson curriculum](CURRICULUM.md), use the [facilitator guide](FACILITATOR_GUIDE.md), and review our [content quality standards](CONTENT_REVIEW.md). See [ROADMAP.md](ROADMAP.md) for planned work and [CONTRIBUTING.md](CONTRIBUTING.md) for how to participate.
+Explore the [six-lesson curriculum](CURRICULUM.md), use the [facilitator guide](FACILITATOR_GUIDE.md), try the [activity pack](ACTIVITY_PACK.md), and review our [content quality standards](CONTENT_REVIEW.md). See [ROADMAP.md](ROADMAP.md) for planned work and [CONTRIBUTING.md](CONTRIBUTING.md) for how to participate.
 
 ## Who is it for?
 
