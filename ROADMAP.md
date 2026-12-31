@@ -11,11 +11,12 @@ This roadmap describes possible next steps. Items are plans, not claims that the
 - [ ] Complete an accessibility review with keyboard and screen-reader users.
 
 ## Milestone 2: Stronger learning materials
-- [ ] Add learning objectives and estimated completion times to each lesson.
-- [ ] Create downloadable facilitator notes and classroom activities.
-- [ ] Add real-world scenarios relevant to different communities and contexts.
-- [ ] Add answer explanations and reflection prompts to each knowledge check.
-- [ ] Review content for accuracy and update it as AI practices and tools change.
+- [x] Add learning objectives and estimated completion times in the curriculum.
+- [x] Create a facilitator guide with a sample workshop plan and offline activities.
+- [x] Add real-world scenarios relevant to different communities and contexts.
+- [x] Add reflection prompts and a verification knowledge check.
+- [x] Add content quality standards and foundational references.
+- [ ] Complete an external educator and learner review.
 
 ## Milestone 3: Community and accessibility
 - [ ] Invite educators, youth organisations and learners to review the materials.
