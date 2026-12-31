@@ -1,0 +1,39 @@
+name: Content feedback
+description: Suggest an improvement to a lesson or learning resource.
+title: "[Content feedback]: "
+labels: ["content", "review"]
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Which resource are you reviewing?
+      placeholder: e.g. CURRICULUM.md, Lesson 3
+    validations:
+      required: true
+  - type: textarea
+    id: what_worked
+    attributes:
+      label: What worked well?
+      description: Share what was clear, useful or practical.
+    validations:
+      required: false
+  - type: textarea
+    id: issue
+    attributes:
+      label: What could be improved?
+      description: Identify confusing, inaccurate, inaccessible or unsuitable content.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included personal or sensitive information about a learner or another person.
+          required: true
